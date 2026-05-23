@@ -1,0 +1,3 @@
+body { background: linear-gradient(135deg, red 0%, #2c3e50 100%); }
+.card {  }
+.nav-link:hover { color: #f1c40f !important; }
